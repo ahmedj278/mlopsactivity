@@ -1,0 +1,13 @@
+groups:
+- name: nvda-operational
+  rules:
+  - alert: NVDADataValidationFailures
+    expr: increase(nvda_data_validation_failures_total[5m]) > 0
+    for: 0s
+    labels: {severity: warning}
+    annotations: {summary: "NVDA replay data validation failure", description: "The replay agent rejected a market data snapshot."}
+  - alert: NVDADriftDetected
+    expr: nvda_drift_detected == 1
+    for: 0s
+    labels: {severity: warning}
+    annotations: {summary: "NVDA model drift detected", description: "The drift policy has triggered retraining."}

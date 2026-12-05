@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.DS_Store
+.evidence/
+evidence/*.jsonl
+evidence/*.sqlite3
+artifacts/*
+!artifacts/.gitkeep
+data/*.csv
+!data/.gitkeep
+.mlflow/
+
+secrets/

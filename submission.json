@@ -1,0 +1,13 @@
+{
+  "challenge_path": "challenge.md",
+  "roll_no": "CHANGE-ME",
+  "repo_url": "CHANGE-ME",
+  "plan_path": "PLAN.md",
+  "compose_path": "compose.yaml",
+  "test_command": "make test",
+  "train_command": "make train",
+  "evidence_path": "evidence/",
+  "prompt_log_path": "prompts.jsonl",
+  "model_manifest_path": "artifacts/model_manifest.json",
+  "ci_workflow_path": ".github/workflows/ci.yml"
+}
